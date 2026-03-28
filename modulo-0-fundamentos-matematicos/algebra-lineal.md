@@ -394,7 +394,8 @@ Esto te fuerza a entender cada operación a nivel de loops y elementos.
 ## Recursos específicos de álgebra lineal
 
 ### Videos (orden recomendado)
-1. **3Blue1Brown — "Essence of Linear Algebra"** — Empieza aquí. 16 episodios que construyen la intuición visual desde cero. Cubre vectores, transformaciones lineales, determinantes, eigenvalues y más.
+1. **3Blue1Brown — "Esencia del Álgebra Lineal"** — Empieza aquí. 16 episodios que construyen la intuición visual desde cero. Cubre vectores, transformaciones lineales, determinantes, eigenvalues y más.
+   - Cap. 1: [Vectores](https://www.youtube.com/watch?v=fNk_zzaMoSs) — punto de partida de la serie
 2. **Khan Academy — Linear Algebra** — Más ejercicios y práctica. Bueno como complemento para solidificar.
 3. **Gilbert Strang — MIT 18.06** — El curso completo de álgebra lineal del MIT. Más profundo, para cuando quieras dominar el tema.
 
