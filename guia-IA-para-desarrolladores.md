@@ -18,7 +18,7 @@ Para cada módulo encontrarás:
 
 ---
 
-## Módulo 0 — Fundamentos Matemáticos (1–2 semanas)
+## [Módulo 0 — Fundamentos Matemáticos (1–2 semanas)](./modulo-0-fundamentos-matematicos/README.md)
 
 ### 🎯 Qué aprenderás
 Aunque no necesitas ser matemático, estos conceptos aparecen constantemente en IA y entenderlos te quitará el miedo a los papers y las implementaciones.
